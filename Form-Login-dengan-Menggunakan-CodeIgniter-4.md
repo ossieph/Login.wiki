@@ -14,7 +14,13 @@ Membuat Form Login dengan menggunakan CodeIgniter 4
 
 4. Kemudian membuat file bare di dalam direktori app/controllers dengan nama "Users.php". Pada Controller ini berfungsi menampilkan form login, verifikasi email dan password.
 
+   ![5](https://user-images.githubusercontent.com/62318886/86554006-98deb600-bf76-11ea-926c-4dbccaeaa60e.PNG)
 
+   ![6](https://user-images.githubusercontent.com/62318886/86553993-91b7a800-bf76-11ea-9f94-ae11265e5115.PNG)
+
+   ![7](https://user-images.githubusercontent.com/62318886/86554004-967c5c00-bf76-11ea-8ead-6f945655d4f4.PNG)
+
+   ![8](https://user-images.githubusercontent.com/62318886/86554005-98461f80-bf76-11ea-9b31-b85cdfb80d07.PNG)
 
 5. Membuat file baru di dalam direktori app/models dengan nama "UserModes.php". Pada file ini berfungsi untuk menyimpan Model, dan konponen terkait dengan database atau penyimpanan.
 
