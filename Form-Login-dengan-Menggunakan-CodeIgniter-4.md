@@ -28,7 +28,7 @@ Membuat Form Login dengan menggunakan CodeIgniter 4
 
 6. Selanjutnya membuat dashboard-nya, dengan cara membuat fie baru dengan nama "dashboard.php" didalam direktori app/views. File ini digunakan untuk menampilkan hasil dari login. Jika login berhasil maka akan menampilkan halaman dashboard ini.
 
-  ![13](https://user-images.githubusercontent.com/62318886/86554154-038ff180-bf77-11ea-98de-aac1ed4162fb.PNG)
+   ![13](https://user-images.githubusercontent.com/62318886/86554154-038ff180-bf77-11ea-98de-aac1ed4162fb.PNG)
 
 7. Setelah membuat tampilan dari dashboard, membuat file controller dashboardnya di direktori app/controller dengan nama "Dashboard.php".
 
@@ -36,11 +36,13 @@ Membuat Form Login dengan menggunakan CodeIgniter 4
 
 8. Selanjutnya membuat tampilan Registrasi di dalam direktori app/view, dengan code sebagai berikut.
 
+   ![11](https://user-images.githubusercontent.com/62318886/86554280-5d90b700-bf77-11ea-8a0b-82253d1996e0.PNG)   
 
+   ![12](https://user-images.githubusercontent.com/62318886/86554285-61243e00-bf77-11ea-9bdb-0cd3ef6ea196.PNG)
 
 9. Dan ini adalah halaman dari file Register diatas.
 
-
+   
 
 10. Menjalankan form login dengan mengetikkan link http://localhost:8080 kemudian mengisi pada bagian email : ossieph26@gmail.com dan password : ossieph26@gmail.com seperti gambar dibawah ini :
 
