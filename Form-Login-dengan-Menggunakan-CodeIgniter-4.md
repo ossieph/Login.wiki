@@ -40,7 +40,7 @@ Membuat Form Login dengan menggunakan CodeIgniter 4
 
 
 
-   Jika email dan password tersedia pada database yang dibuat di atas, maka akn muncul halaman dashboard yang telah dibuat seperti gambar dibawah ini
+    Jika email dan password tersedia pada database yang dibuat di atas, maka akn muncul halaman dashboard yang telah dibuat seperti gambar dibawah ini
 
 
 
@@ -48,4 +48,4 @@ Membuat Form Login dengan menggunakan CodeIgniter 4
 
 
 
-   Maka akan muncul peringatan dan akan tetap di halam login seperti dibawah ini 
+    Maka akan muncul peringatan dan akan tetap di halam login seperti dibawah ini 
