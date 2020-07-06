@@ -1,0 +1,51 @@
+Membuat Form Login dengan menggunakan CodeIgniter 4
+
+1. Pertama, membuat database dengan nama "login" kemudain membuat tabel dengan nama "users".
+
+
+
+2. Selanjutnya melakukan konfigurasi koneksi database dengan framework CodeIgniter, dengan membuka file .env, kemudian pada bagian hostname diganti menjadi "localhost", username menjadi "root", bagian password dikosonhi, dan pada bagian database diganti dengan "login".
+
+
+
+3. Membuat file baru di dalam direktori app/views dengan nama "login.php". File ini berfungsi untuk menampilkan halaman login.
+
+
+
+4. Kemudian membuat file bare di dalam direktori app/controllers dengan nama "Users.php". Pada Controller ini berfungsi menampilkan form login, verifikasi email dan password.
+
+
+
+5. Membuat file baru di dalam direktori app/models dengan nama "UserModes.php". Pada file ini berfungsi untuk menyimpan Model, dan konponen terkait dengan database atau penyimpanan.
+
+
+
+6. Selanjutnya membuat dashboard-nya, dengan cara membuat fie baru dengan nama "dashboard.php" didalam direktori app/views. File ini digunakan untuk menampilkan hasil dari login. Jika login berhasil maka akan menampilkan halaman dashboard ini.
+
+
+
+7. Setelah membuat tampilan dari dashboard, membuat file controller dashboardnya di direktori app/controller dengan nama "Dashboard.php".
+
+
+
+8. Selanjutnya membuat tampilan Registrasi di dalam direktori app/view, dengan code sebagai berikut.
+
+
+
+9. Dan ini adalah halaman dari file Register diatas.
+
+
+
+10. Menjalankan form login dengan mengetikkan link http://localhost:8080 kemudian mengisi pada bagian email : ossieph26@gmail.com dan password : ossieph26@gmail.com seperti gambar dibawah ini :
+
+
+
+   Jika email dan password tersedia pada database yang dibuat di atas, maka akn muncul halaman dashboard yang telah dibuat seperti gambar dibawah ini
+
+
+
+11. Kemudian jika memasukan email dan password yang belum terdapat di database seperti dibawah ini :
+
+
+
+   Maka akan muncul peringatan dan akan tetap di halam login seperti dibawah ini 
