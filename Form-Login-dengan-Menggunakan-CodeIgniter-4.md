@@ -23,16 +23,16 @@ Membuat Form Login dengan menggunakan CodeIgniter 4
    ![8](https://user-images.githubusercontent.com/62318886/86554005-98461f80-bf76-11ea-9b31-b85cdfb80d07.PNG)
 
 5. Membuat file baru di dalam direktori app/models dengan nama "UserModes.php". Pada file ini berfungsi untuk menyimpan Model, dan konponen terkait dengan database atau penyimpanan.
-
-
+ 
+   ![9](https://user-images.githubusercontent.com/62318886/86554110-e3f8c900-bf76-11ea-8ea0-689e011bf9b6.PNG)
 
 6. Selanjutnya membuat dashboard-nya, dengan cara membuat fie baru dengan nama "dashboard.php" didalam direktori app/views. File ini digunakan untuk menampilkan hasil dari login. Jika login berhasil maka akan menampilkan halaman dashboard ini.
 
-
+  ![13](https://user-images.githubusercontent.com/62318886/86554154-038ff180-bf77-11ea-98de-aac1ed4162fb.PNG)
 
 7. Setelah membuat tampilan dari dashboard, membuat file controller dashboardnya di direktori app/controller dengan nama "Dashboard.php".
 
-
+   ![10](https://user-images.githubusercontent.com/62318886/86554187-186c8500-bf77-11ea-9aba-9849ae9b16c4.PNG)
 
 8. Selanjutnya membuat tampilan Registrasi di dalam direktori app/view, dengan code sebagai berikut.
 
